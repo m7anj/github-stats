@@ -2,6 +2,8 @@
 
 A Rust CLI tool that fetches and displays GitHub user statistics in your terminal.
 
+(I made this to learn Rust, specifically API's and arg parsing)
+
 ## What it does
 
 Shows GitHub stats for any user:
@@ -38,7 +40,3 @@ Fetches data from GitHub's public REST API and formats it for terminal display. 
 ## Rate limits
 
 GitHub allows 60 requests/hour for unauthenticated requests. The tool will show a warning if you hit the limit.
-
-## License
-
-MIT
